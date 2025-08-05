@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>notesyy</title>
+    <link rel="stylesheet" href="notesyy.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="navbar">
+        <h1>Notesyy!</h1>
+    </div>
+    <div class="container">
+        <div class="bookcontainer">
+        <h2>The seven stages of life</h2>
+        <h4>-william shakespere</h4>
+        <p>Infancy: The stage of being a baby, completely dependent on others.
+Schoolboy: The stage of childhood, where one goes to school and learns.
+Teenager: The stage of youth, characterized by the pursuit of love and passion.
+Young man: The stage of adulthood, where one seeks to establish a career and identity.
+Middle-aged: The stage of maturity, often associated with responsibility and wisdom.
+Old age: The stage of reflection, where one looks back on life experiences.
+Dotage and death: The final stage, representing the decline of life and eventual death.</p>
+        <button onclick="deletebook(event)" class="notedelete">Delete</button>
+        </div>
+    </div>
+    <div class="popupoverlay"></div>
+    <div class="detailbox">
+        <h2>ADD NOTES</h2>
+        <form>
+            <input type="text" placeholder="Notes title" id="booktitleinput">
+            <input type="text" placeholder="Notes author" id="bookauthorinput">
+            <textarea placeholder="Short notes" id="bookdescription"></textarea>
+            <button onclick="addcontent()" id="addbook">Add</button>
+            <button id="cancelbook">Cancel</button>
+        </form>
+    </div>
+    <button onclick="showdetailbox(e)"class="addbutton" id="addpopup">+</button>
+
+    <script src="notesyy.js"></script>
+</body>
+</html>
